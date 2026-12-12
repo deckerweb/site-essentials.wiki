@@ -12,6 +12,17 @@ Site Essentials macht die tägliche Arbeit mit WordPress einfacher. Das Plugin b
 
 ![Website-Zustand auf einen Blick](https://raw.githubusercontent.com/deckerweb/site-essentials/main/assets-github/screenshots/health-dashboard-de.png)
 
+## Video-Anleitungen (Englisch)
+
+### Plugin-Tour: WordPress für die Kundenübergabe vorbereiten
+
+[![Plugin-Tour: WordPress für die Kundenübergabe vorbereiten](https://raw.githubusercontent.com/deckerweb/site-essentials/main/assets-github/video-preview-tour-en.svg)](https://www.youtube.com/watch?v=Nx0ZDHw-Bko)
+
+### Wartungsmodus einrichten und Website wieder öffnen
+
+[![Wartungsmodus einrichten und Website wieder öffnen](https://raw.githubusercontent.com/deckerweb/site-essentials/main/assets-github/video-preview-maintenance-en.svg)](https://www.youtube.com/watch?v=SKJvTB9bM8E)
+
+
 ## Neu in 1.3.0
 
 [Inhaltsübersicht](Dashboard-de) · [Kommentar-Gespräche](Kommentar-Gespraeche) · [Netzwerkvorgaben](Netzwerkvorgaben) · [WordPress 7.2](WordPress-72-de)

@@ -12,6 +12,17 @@ Site Essentials makes everyday work with WordPress easier. It brings useful tool
 
 ![Site Health at a glance](https://raw.githubusercontent.com/deckerweb/site-essentials/main/assets-github/screenshots/health-dashboard-en.png)
 
+## Video walkthroughs
+
+### Plugin tour: A better WordPress client handover
+
+[![Plugin tour: A better WordPress client handover](https://raw.githubusercontent.com/deckerweb/site-essentials/main/assets-github/video-preview-tour-en.svg)](https://www.youtube.com/watch?v=Nx0ZDHw-Bko)
+
+### Maintenance mode: Set up and reopen
+
+[![Maintenance mode: Set up and reopen](https://raw.githubusercontent.com/deckerweb/site-essentials/main/assets-github/video-preview-maintenance-en.svg)](https://www.youtube.com/watch?v=SKJvTB9bM8E)
+
+
 ## New in 1.3.0
 
 [Content overview](Dashboard) · [Comment conversations](Comment-conversations) · [Network policies](Network-policies) · [WordPress 7.2](WordPress-72)

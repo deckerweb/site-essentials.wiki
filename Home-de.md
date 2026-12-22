@@ -8,7 +8,7 @@
 
 Site Essentials macht die tägliche Arbeit mit WordPress einfacher. Das Plugin bündelt nützliche Werkzeuge, macht wichtige Website-Informationen übersichtlich sichtbar und hilft dir, die Verwaltung auf das Wesentliche zu reduzieren. Du entscheidest, welche Funktionen du nutzt – für weniger Umwege und eine WordPress-Oberfläche, die zu deiner Arbeit passt.
 
-**Site Essentials 1.3.0 · WordPress 7.1+ · PHP 8.2+**
+**Site Essentials 1.4.0 · WordPress 7.1+ · PHP 8.2+**
 
 ![Website-Zustand auf einen Blick](https://raw.githubusercontent.com/deckerweb/site-essentials/main/assets-github/screenshots/health-dashboard-de.png)
 
@@ -23,9 +23,9 @@ Site Essentials macht die tägliche Arbeit mit WordPress einfacher. Das Plugin b
 [![Wartungsmodus einrichten und Website wieder öffnen](https://raw.githubusercontent.com/deckerweb/site-essentials/main/assets-github/video-preview-maintenance-en.svg)](https://www.youtube.com/watch?v=SKJvTB9bM8E)
 
 
-## Neu in 1.3.0
+## Neu in 1.4.0
 
-[Inhaltsübersicht](Dashboard-de) · [Kommentar-Gespräche](Kommentar-Gespraeche) · [Netzwerkvorgaben](Netzwerkvorgaben) · [WordPress 7.2](WordPress-72-de)
+Lokale Ersatzavatare und optionale Gravatar-Übernahme, getrennte Kommentar-Kennzeichnungen, kompakte Gesprächsnavigation und gezielte Multisite-Ergänzungen. [Einrichtung und Grenzen](FAQ-de) · [Vollständiger Änderungsverlauf](CHANGELOG-de)
 
 ## Weitere Anleitungen
 
@@ -39,6 +39,7 @@ Site Essentials macht die tägliche Arbeit mit WordPress einfacher. Das Plugin b
 - [Wartungsmodus](Wartungsmodus)
 - [Website-Prüfungen](Website-Pruefungen)
 - [Falcon und Unbloater ersetzen](Uebernahmehilfe)
+- [Lokale Avatare und Bildübernahme](Lokale-Avatare)
 - [Fragen nach Themen](FAQ-de)
 - [Änderungsverlauf](CHANGELOG-de)
 - [Hilfe und Sicherheit](Hilfe-und-Sicherheit)
